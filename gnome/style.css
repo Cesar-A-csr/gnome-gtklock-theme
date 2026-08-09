@@ -11,6 +11,13 @@ window, .background {
   color: #fafafb;
 }
 
+/* Date */
+#date-label {
+  color: #fafafb;
+  font-size: 14pt;
+  font-weight: bold;
+}
+
 /* Clock */
 #clock-label {
   color: #fafafb;

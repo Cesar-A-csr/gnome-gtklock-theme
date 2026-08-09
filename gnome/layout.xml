@@ -10,14 +10,42 @@
 		<property name="valign">fill</property>
 		<property name="orientation">vertical</property>
 		<property name="spacing">5</property>
+    
     <child>
-      <object class="GtkLabel" id="clock-label">
-        <property name="name">clock-label</property>
-        <property name="halign">center</property>
-        <property name="valign">start</property>
-        <property name="margin-bottom">10</property>
+      <object class="GtkBox">
+		    <property name="margin-left">100</property>
+		    <property name="margin-right">100</property>
+		    <property name="margin-bottom">5</property>
+		    <property name="halign">center</property>
+		    <property name="valign">fill</property>
+		    <property name="orientation">horizontal</property>
+		    <property name="spacing">5</property>
+      
+      <!-- Date -->
+      <child>
+        <object class="GtkLabel" id="date-label">
+          <property name="name">date-label</property>
+          <property name="label"></property>
+          <property name="halign">center</property>
+          <property name="valign">start</property>
+          <property name="margin-bottom">10</property>
+        </object>
+      </child>
+    
+      <!-- Clock -->
+      <child>
+        <object class="GtkLabel" id="clock-label">
+          <property name="name">clock-label</property>
+          <property name="label"></property>
+          <property name="halign">center</property>
+          <property name="valign">start</property>
+          <property name="margin-bottom">10</property>
+        </object>
+      </child>
       </object>
     </child>
+      
+    
     <child>
       <object class="GtkBox"/>
       <packing>
@@ -25,6 +53,7 @@
         <property name="fill">1</property>
       </packing>
     </child>
+		
 		<child>
 			<object class="GtkRevealer" id="body-revealer">
 				<property name="transition-type">none</property>
@@ -45,7 +74,7 @@
                 <signal name="icon-release" handler="window_pw_toggle_vis"/>
                 <signal name="activate" handler="window_pw_check"/>
               </object>
-							<packing>
+              <packing>
 								<property name="left-attach">1</property>
 								<property name="top-attach">0</property>
 								<property name="width">2</property>
@@ -93,6 +122,7 @@
 				</child>
 			</object>
 		</child>
+    
     <child>
       <object class="GtkBox"/>
       <packing>
